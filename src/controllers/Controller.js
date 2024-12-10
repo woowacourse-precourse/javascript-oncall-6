@@ -12,8 +12,7 @@ class Controller {
     const monthAndDay = await this.#inputView.getMonthAndDay();
     console.log('테스트', monthAndDay);
 
-    const weekdaysWorkers = await this.#inputView.getWeekdaysWorkers();
-    const holidaysWorkers = await this.#inputView.getHolidaysWorkers();
+    const [weekdaysWorkers, holidaysWorkers] = await this.#inputView.getWorkers();
   }
 }
 

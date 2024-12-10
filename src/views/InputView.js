@@ -14,21 +14,16 @@ class InputView {
     });
   }
 
-  async getWeekdaysWorkers() {
+  async getWorkers() {
     return retryInput(async () => {
       const weekdaysWorkers = await Console.readLineAsync(INPUT.WEEKDAYS_WORK);
       const parsedWeekdaysWorkers = parseWorkerString(weekdaysWorkers);
       validateWorkers(parsedWeekdaysWorkers);
-      return parsedWeekdaysWorkers;
-    });
-  }
 
-  async getHolidaysWorkers() {
-    return retryInput(async () => {
       const holidaysWorkers = await Console.readLineAsync(INPUT.HOLIDAYS_WORK);
       const parsedHolidaysWorkers = parseWorkerString(holidaysWorkers);
       validateWorkers(parsedHolidaysWorkers);
-      return parsedHolidaysWorkers;
+      return [parsedWeekdaysWorkers, parsedHolidaysWorkers];
     });
   }
 }

@@ -47,17 +47,17 @@
 
 ## Service
 
-### workingService
-
-- [ ]
+- workService
 
 ## Utils
 
-- [ ] retryInput
+- [x] parseString
+- [x] retryInput
+- [x] validator
 
 ## validator
 
-- [ ] 닉네임 중복 X
+- [x] 닉네임 중복 X
 - [x] 닉네임 최대 5글자
 
 - [x] 근무자 최소 5명

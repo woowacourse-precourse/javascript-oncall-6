@@ -18,7 +18,7 @@ export const validateWorkers = (workers) => {
     throw new Error(ERRORS.INVALID_INPUT);
   }
 
-  if (workers.length < 4 || workers.length > 35) {
+  if (workers.length < 5 || workers.length > 35) {
     throw new Error(ERRORS.INVALID_INPUT);
   }
 
