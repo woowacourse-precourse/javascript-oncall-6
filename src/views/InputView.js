@@ -1,4 +1,6 @@
+import { Console } from '@woowacourse/mission-utils';
 import { INPUT } from '../constants/messages.js';
+import { retryInput } from '../utils/retryInput.js';
 
 class InputView {
   async getMonthAndDay() {

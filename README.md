@@ -17,13 +17,14 @@
 
 ## Constants
 
-- [ ] error 메시지
-- [ ] input 메시지
-- [ ] output 메시지
+- [x] error 메시지
+- [x] input 메시지
+- [x] output 메시지
 
 ## Model
 
-- [ ]
+- [ ] WeekdaysWorkers
+- [ ] HolidaysWorkers
 - [ ] Holidays
 
 ## View
@@ -33,10 +34,11 @@
 - [ ] 비상 근무 월(숫자) , 시작 요일 입력
 - [ ] 평일 비상 근무 입력
 - [ ] 휴일 비상 근무 입력
+- [ ] InputView Validation 적용
 
 ### OutputView
 
-- [ ] retryInput
+- [x] retryInput
 - [ ]
 
 ## Controller
@@ -67,8 +69,9 @@
 
 ## 📌 공통 요구사항
 
-- 메서드 10라인 제한
+- 메서드 15라인 제한
 - else 사용 지양 (early return 활용)
+- indent 2까지
 - 단위 테스트 작성
 - "[ERROR]" 프리픽스를 가진 에러 메시지 출력
 - 에러 발생 시 해당 부분부터 다시 입력받기
